@@ -13,6 +13,10 @@ scoreboard objectives add lbp_info_var dummy
 scoreboard objectives add lbp_info_orig dummy
 scoreboard objectives add lbp_info_turn dummy
 scoreboard objectives add lbp_info_idx dummy
+scoreboard players set #f_mul lbp_info 1664525
+scoreboard players set #f_shift lbp_info 65536
+scoreboard players set #f_4 lbp_info 2
+scoreboard players set #f_s4 lbp_info 4
 team add lbp_info_piglin
 team modify lbp_info_piglin color gold
 team add lbp_info_melee

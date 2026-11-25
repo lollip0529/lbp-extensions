@@ -42,11 +42,12 @@ execute as @e[tag=removal_filter] at @s run tp @s ~ -100 ~
 execute as @e[tag=removal_filter] run data merge entity @s {Health:0.0f, DeathLootTable:"minecraft:empty", Silent:1}
 kill @e[tag=removal_filter]
 
-# Clear the last bastion generated without terrain to make room for the next one
-execute if score terrain settings matches 1 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
+scoreboard players set #inpl practice 0
+execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 if score cur_bastion_no_t practice = bastion_type bastion.temp if score cur_rotation_no_t practice = bastion_rotation bastion.temp if score cur_floor_no_t practice = practice_floor settings run scoreboard players set #inpl practice 1
+execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 if score #inpl practice matches 0 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
+execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 if score #inpl practice matches 1 positioned 0 128 0 run function lbp_ext:fast/inpl/clean
 
-# If terrain is disabled, generate the floor for the bastion
-execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 positioned 0 127 0 run function practice:_start/terrain/place_floor
+execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 if score #inpl practice matches 0 positioned 0 127 0 run function practice:_start/terrain/place_floor
 
 # If rerun terrain is enabled in settings, reload the bastion and terrain
 execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_override
@@ -64,6 +65,7 @@ execute if score stables_guarantee_triple bastion.settings matches 1 if score re
 execute if score bridge_guarantee_triple bastion.settings matches 1 if score rerun_terrain settings matches 1 run function practice:_start/bridge_override
 
 execute if score rerun_terrain settings matches 1 at @e[type=area_effect_cloud, tag=chunk_aligned, limit=1] run function bastionbuilder:regenerate
+scoreboard players set #inpl practice 0
 
 execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_restore
 execute if score stables_guarantee_triple bastion.settings matches 1 run function practice:_start/stables_rampart_restore
