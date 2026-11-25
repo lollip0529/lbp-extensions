@@ -1,3 +1,5 @@
+execute if score #laid lbp_info matches 0 as @e[type=area_effect_cloud, tag=lbp_info_origin] if score @s lbp_info = #bid lbp_info at @s run function lbp_ext:info/layout/bastion
+
 function lbp_ext:info/look
 scoreboard players set #dir lbp_info 1
 execute if predicate practice:sneaking run scoreboard players set #dir lbp_info -1
