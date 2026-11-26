@@ -1,3 +1,5 @@
+execute if score #save_step practice matches -1..6 run function lbp_ext:fast/save/flush
+
 effect clear @a fire_resistance
 
 execute as @e[tag=bastion_mob] run data merge entity @s {Motion:[0.0d,0.0d,0.0d]}

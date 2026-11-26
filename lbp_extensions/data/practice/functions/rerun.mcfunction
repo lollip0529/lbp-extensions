@@ -1,3 +1,7 @@
+scoreboard players set #need_gloot practice 0
+execute if score rerun_terrain settings matches 0 if score #save_step practice matches -1..6 run function lbp_ext:fast/save/flush
+function lbp_ext:fast/cancel_pending
+
 # Undo Shuffle Wand swaps first, a rerun can rebuild over the bastion in place
 function lbp_ext:info/restore
 

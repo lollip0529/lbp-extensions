@@ -4,5 +4,8 @@ scoreboard players set #f_mul lbp_info 1664525
 scoreboard players set #f_shift lbp_info 65536
 scoreboard players set #f_4 lbp_info 2
 scoreboard players set #f_s4 lbp_info 4
+scoreboard players set #f_neg1 lbp_info -1
+scoreboard players set #f_32768 lbp_info 32768
+scoreboard players set #f_4_loc lbp_info 4
 scoreboard players operation #f_rng lbp_info = current bastion.rng
 execute unless score treasure_decay bastion.settings matches -1..1 run scoreboard players set treasure_decay bastion.settings 0

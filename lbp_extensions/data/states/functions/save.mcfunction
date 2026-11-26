@@ -24,6 +24,9 @@ function lbp_ext:kill_duplicate_mobs
 execute as @e[type=item, tag=saved_item] run data modify entity @s Item.tag.saved_pickup_delay set from entity @s PickupDelay
 execute as @e[type=item, tag=saved_item] run data merge entity @s {PickupDelay:32767}
 
+scoreboard players set #save_step practice 7
+execute if score #need_gloot practice matches 1 run function lbp_ext:fast/save/finish_gloot
+
 execute as @e[type=area_effect_cloud, tag=!hub_entity, tag=!bastion_chest] at @s run tp ~ ~100 ~
 execute at @e[type=area_effect_cloud, tag=chunk_aligned, sort=nearest, limit=1] positioned ~ ~-100 ~ run function practice:_start/terrain/save
 execute as @e[type=area_effect_cloud, tag=!hub_entity, tag=!bastion_chest] at @s run tp ~ ~-100 ~

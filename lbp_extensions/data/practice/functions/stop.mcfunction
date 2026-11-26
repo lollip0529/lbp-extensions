@@ -1,3 +1,4 @@
+function lbp_ext:fast/cancel_pending
 schedule clear practice:_start/run_tick
 schedule clear practice:_start/wait_for_movement/_standard/wait
 schedule clear practice:_start/clear_forceload

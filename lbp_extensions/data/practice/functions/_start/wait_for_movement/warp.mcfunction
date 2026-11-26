@@ -1,5 +1,6 @@
 execute if score #has_state_inventory practice matches 1 run function practice:_start/wait_for_movement/standard
 
+execute unless score #has_state_inventory practice matches 1 if score tick_warp settings matches 1.. if score #save_step practice matches -1..6 run function lbp_ext:fast/save/flush
 execute unless score #has_state_inventory practice matches 1 if score tick_warp settings matches 1.. as @e[tag=bastion_mob] run data merge entity @s {NoAI: 0, Silent:0}
 execute unless score #has_state_inventory practice matches 1 if score tick_warp settings matches 1.. run title @a actionbar {"text":"Warping...","italic":true,"color":"gray"}
 execute unless score #has_state_inventory practice matches 1 if score tick_warp settings matches 1.. run function practice:_start/silent_gamemode/unschedule

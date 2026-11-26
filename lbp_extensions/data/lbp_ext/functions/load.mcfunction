@@ -17,6 +17,12 @@ scoreboard players set #f_mul lbp_info 1664525
 scoreboard players set #f_shift lbp_info 65536
 scoreboard players set #f_4 lbp_info 2
 scoreboard players set #f_s4 lbp_info 4
+scoreboard players set #f_neg1 lbp_info -1
+scoreboard players set #f_32768 lbp_info 32768
+scoreboard players set #f_4_loc lbp_info 4
+scoreboard players set #save_step practice 7
+scoreboard players set #need_gloot practice 0
+scoreboard players set #t2_pend practice 0
 team add lbp_info_piglin
 team modify lbp_info_piglin color gold
 team add lbp_info_melee
