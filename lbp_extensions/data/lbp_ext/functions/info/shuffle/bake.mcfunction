@@ -9,3 +9,4 @@ scoreboard players operation #orig5 lbp_info = #slot5 lbp_info
 scoreboard players operation #orig6 lbp_info = #slot6 lbp_info
 scoreboard players operation #orig8 lbp_info = #slot8 lbp_info
 execute as @e[type=area_effect_cloud,tag=lbp_info_piece] run scoreboard players operation @s lbp_info_orig = @s lbp_info_var
+scoreboard players set #ever_shuffled lbp_info 0

@@ -10,4 +10,5 @@ execute if score #shuffled lbp_info matches 0 as @e[type=area_effect_cloud, tag=
 execute if entity @e[type=area_effect_cloud, tag=lbp_info_aimed] run function lbp_ext:info/piece/say
 
 execute if score #shuffled lbp_info matches 0 run title @s actionbar {"text":"Look at a rampart, gap, stall, housing or treasure room piece to shuffle it","color":"gray"}
+execute if score #shuffled lbp_info matches 1 run scoreboard players set #ever_shuffled lbp_info 1
 execute if score #shuffled lbp_info matches 1 run function lbp_ext:info/render

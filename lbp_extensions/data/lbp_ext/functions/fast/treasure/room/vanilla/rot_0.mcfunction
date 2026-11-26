@@ -6,124 +6,145 @@ scoreboard players set #f_b4 lbp_info 4
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0/3
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1/0
+execute if score #tl_ch lbp_info matches 0 run scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0
+execute if score #tl_ch lbp_info matches 1 run scoreboard players set #tr_turn lbp_info 0
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b4 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b4 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0/0
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2/0
-execute if score #tl_ch lbp_info matches 2 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3/0
-execute if score #tl_ch lbp_info matches 3 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1/0
+scoreboard players set #tr_turn lbp_info 0
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2
+execute if score #tl_ch lbp_info matches 2 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3
+execute if score #tl_ch lbp_info matches 3 positioned ~2 ~ ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1/3
-execute if score #tl_ch lbp_info matches 1 positioned ~6 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0/2
+execute if score #tl_ch lbp_info matches 0 run scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1
+execute if score #tl_ch lbp_info matches 1 run scoreboard players set #tr_turn lbp_info 2
+execute if score #tl_ch lbp_info matches 1 positioned ~6 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~6 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1/1
-execute if score #tl_ch lbp_info matches 1 positioned ~6 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0/1
+scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 0 positioned ~6 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1
+execute if score #tl_ch lbp_info matches 1 positioned ~6 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b3 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b3 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2/0
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1/0
-execute if score #tl_ch lbp_info matches 2 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0/0
+scoreboard players set #tr_turn lbp_info 0
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1
+execute if score #tl_ch lbp_info matches 2 positioned ~2 ~16 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~16 ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1/0
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~16 ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0/0
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~16 ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~16 ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0/0
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1/0
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0/0
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1/0
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~7 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1/3
-execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0/3
+scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~2 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1
+execute if score #tl_ch lbp_info matches 1 positioned ~2 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b4 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b4 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1/1
-execute if score #tl_ch lbp_info matches 1 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2/1
-execute if score #tl_ch lbp_info matches 2 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0/1
-execute if score #tl_ch lbp_info matches 3 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3/1
+scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 0 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1
+execute if score #tl_ch lbp_info matches 1 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2
+execute if score #tl_ch lbp_info matches 2 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0
+execute if score #tl_ch lbp_info matches 3 positioned ~30 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b4 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b4 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3/3
-execute if score #tl_ch lbp_info matches 1 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1/3
-execute if score #tl_ch lbp_info matches 2 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0/3
-execute if score #tl_ch lbp_info matches 3 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2/3
+scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3
+execute if score #tl_ch lbp_info matches 1 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1
+execute if score #tl_ch lbp_info matches 2 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0
+execute if score #tl_ch lbp_info matches 3 positioned ~7 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b3 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b3 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0/1
-execute if score #tl_ch lbp_info matches 1 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1/1
-execute if score #tl_ch lbp_info matches 2 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2/1
+scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 0 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1
+execute if score #tl_ch lbp_info matches 2 positioned ~30 ~16 ~2 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b3 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b3 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0/3
-execute if score #tl_ch lbp_info matches 1 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2/3
-execute if score #tl_ch lbp_info matches 2 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1/3
+scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2
+execute if score #tl_ch lbp_info matches 2 positioned ~7 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~7 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0/3
-execute if score #tl_ch lbp_info matches 1 positioned ~7 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1/3
+execute if score #tl_ch lbp_info matches 0 positioned ~7 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~7 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~31 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0/0
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1/1
+execute if score #tl_ch lbp_info matches 0 run scoreboard players set #tr_turn lbp_info 0
+execute if score #tl_ch lbp_info matches 0 positioned ~31 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0
+execute if score #tl_ch lbp_info matches 1 run scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b4 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b4 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0/2
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3/2
-execute if score #tl_ch lbp_info matches 2 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1/2
-execute if score #tl_ch lbp_info matches 3 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2/2
+scoreboard players set #tr_turn lbp_info 2
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_3
+execute if score #tl_ch lbp_info matches 2 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_1
+execute if score #tl_ch lbp_info matches 3 positioned ~35 ~ ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/bottom/wall_2
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~ ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0/1
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1/2
+execute if score #tl_ch lbp_info matches 0 run scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~ ~31 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_0
+execute if score #tl_ch lbp_info matches 1 run scoreboard players set #tr_turn lbp_info 2
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~ ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/bottom/corner_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~16 ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1/2
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~16 ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0/2
+scoreboard players set #tr_turn lbp_info 2
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~16 ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~16 ~6 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b3 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b3 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0/2
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1/2
-execute if score #tl_ch lbp_info matches 2 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2/2
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_0
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_1
+execute if score #tl_ch lbp_info matches 2 positioned ~35 ~16 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/mid/wall_2
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~31 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0/3
-execute if score #tl_ch lbp_info matches 1 positioned ~31 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1/3
+scoreboard players set #tr_turn lbp_info 3
+execute if score #tl_ch lbp_info matches 0 positioned ~31 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_0
+execute if score #tl_ch lbp_info matches 1 positioned ~31 ~16 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/middle/corner_1
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1/1
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0/1
+scoreboard players set #tr_turn lbp_info 1
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~31 ~2 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0
 scoreboard players operation #tl_ch lbp_info = #tl_packed lbp_info
 scoreboard players operation #tl_ch lbp_info %= #f_b2 lbp_info
 scoreboard players operation #tl_packed lbp_info /= #f_b2 lbp_info
-execute if score #tl_ch lbp_info matches 0 positioned ~35 ~31 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1/2
-execute if score #tl_ch lbp_info matches 1 positioned ~35 ~31 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0/2
-execute if score #tl_packed lbp_info matches 0 positioned ~35 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0/2
-execute if score #tl_packed lbp_info matches 1 positioned ~35 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1/2
+scoreboard players set #tr_turn lbp_info 2
+execute if score #tl_ch lbp_info matches 0 positioned ~35 ~31 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_1
+execute if score #tl_ch lbp_info matches 1 positioned ~35 ~31 ~30 run function lbp_ext:fast/treasure/rp/vanilla/walls/top/wall_0
+execute if score #tl_packed lbp_info matches 0 positioned ~35 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_0
+execute if score #tl_packed lbp_info matches 1 positioned ~35 ~31 ~35 run function lbp_ext:fast/treasure/rp/vanilla/corners/top/corner_1

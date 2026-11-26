@@ -8,6 +8,8 @@ scoreboard players operation #rot lbp_info = bastion_rotation bastion.temp
 scoreboard players operation #lay_tw lbp_info = treasure_wall bastion.settings
 scoreboard players set #laid lbp_info 0
 scoreboard players set #boxed lbp_info 0
+scoreboard players set #saved_boxes lbp_info 0
+scoreboard players set #ever_shuffled lbp_info 0
 
 # Labels get redrawn from this marker, so it doesn't matter who toggles them or from where
 summon area_effect_cloud ~ ~ ~ {Tags:["lbp_info_origin"], Duration:2147483647, Radius:0f, WaitTime:0}

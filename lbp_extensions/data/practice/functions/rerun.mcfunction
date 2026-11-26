@@ -2,8 +2,7 @@ scoreboard players set #need_gloot practice 0
 execute if score rerun_terrain settings matches 0 if score #save_step practice matches -1..6 run function lbp_ext:fast/save/flush
 function lbp_ext:fast/cancel_pending
 
-# Undo Shuffle Wand swaps first, a rerun can rebuild over the bastion in place
-function lbp_ext:info/restore
+execute if score #ever_shuffled lbp_info matches 1 run function lbp_ext:info/restore
 
 schedule clear practice:_start/run_tick
 schedule clear practice:_start/wait_for_movement/_standard/wait
@@ -27,7 +26,7 @@ effect give @a jump_boost 1 255 true
 
 execute as @a run attribute @s generic.knockback_resistance base set 1
 
-execute as @a run function loadout:apply
+execute unless score #has_state_inventory practice matches 1 as @a run function loadout:apply
 execute if score #has_state_inventory practice matches 1 as @a run function lbp_ext:apply_state_inventory
 
 scoreboard players reset @a damage_taken
@@ -53,17 +52,15 @@ execute if score terrain settings matches 1 if score rerun_terrain settings matc
 
 execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 if score #inpl practice matches 0 positioned 0 127 0 run function practice:_start/terrain/place_floor
 
-# If rerun terrain is enabled in settings, reload the bastion and terrain
-execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_override
-execute if score stables_guarantee_triple bastion.settings matches 1 run function practice:_start/stables_rampart_override
-execute if score bridge_guarantee_triple bastion.settings matches 1 run function practice:_start/bridge_override
-
-execute if score rerun_terrain settings matches 0 run function bastionbuilder:internal/utils/load_settings
-execute if score rerun_terrain settings matches 0 run function bastionbuilder:internal/pre_place
+execute if score rerun_terrain settings matches 0 run gamerule doMobLoot false
+execute if score rerun_terrain settings matches 0 run gamerule doTileDrops false
+execute if score rerun_terrain settings matches 0 run kill @e[type=area_effect_cloud, tag=bastion_chest]
+execute if score rerun_terrain settings matches 0 run kill @e[type=area_effect_cloud, tag=lava_fix_bridge]
 execute if score rerun_terrain settings matches 0 at @e[type=area_effect_cloud, tag=chunk_aligned, limit=1] run function practice:_start/terrain/load
+execute if score rerun_terrain settings matches 0 if score #saved_boxes lbp_info matches 1 run scoreboard players set #boxed lbp_info 1
+execute if score rerun_terrain settings matches 0 if score #saved_boxes lbp_info matches 0 run scoreboard players set #boxed lbp_info 0
 execute if score rerun_terrain settings matches 0 run function bastionbuilder:internal/post_place
 
-# If rerun terrain is disabled, regenerate just the bastion
 execute if score stables_guarantee_good_gap bastion.settings matches 0 if score rerun_terrain settings matches 1 run function practice:_start/stables_gap_override
 execute if score stables_guarantee_triple bastion.settings matches 1 if score rerun_terrain settings matches 1 run function practice:_start/stables_rampart_override
 execute if score bridge_guarantee_triple bastion.settings matches 1 if score rerun_terrain settings matches 1 run function practice:_start/bridge_override
@@ -71,11 +68,11 @@ execute if score bridge_guarantee_triple bastion.settings matches 1 if score rer
 execute if score rerun_terrain settings matches 1 at @e[type=area_effect_cloud, tag=chunk_aligned, limit=1] run function bastionbuilder:regenerate
 scoreboard players set #inpl practice 0
 
-execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_restore
-execute if score stables_guarantee_triple bastion.settings matches 1 run function practice:_start/stables_rampart_restore
-execute if score bridge_guarantee_triple bastion.settings matches 1 run function practice:_start/bridge_restore
+execute if score stables_guarantee_good_gap bastion.settings matches 0 if score rerun_terrain settings matches 1 run function practice:_start/stables_gap_restore
+execute if score stables_guarantee_triple bastion.settings matches 1 if score rerun_terrain settings matches 1 run function practice:_start/stables_rampart_restore
+execute if score bridge_guarantee_triple bastion.settings matches 1 if score rerun_terrain settings matches 1 run function practice:_start/bridge_restore
 
-function lbp_ext:kill_duplicate_mobs
+execute if score rerun_terrain settings matches 0 run function lbp_ext:kill_duplicate_mobs
 
 
 
