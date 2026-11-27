@@ -2,14 +2,18 @@
 
 function lbp_ext:fast/init
 function bastionbuilder:internal/place/units/lower/lower/random_lower/rot_0
-function lbp_ext:fast/next_v
-execute if score #fv lbp_info matches 0 positioned ~-16 ~ ~18 run setblock ~ ~ ~ structure_block{mode:"LOAD",rotation:"NONE",name:"lbp_ext:fast/units/fixed_walls_0"}
-execute if score #fv lbp_info matches 1 positioned ~-16 ~ ~18 run setblock ~ ~ ~ structure_block{mode:"LOAD",rotation:"NONE",name:"lbp_ext:fast/units/fixed_walls_1"}
+setblock ~-16 ~ ~18 structure_block{mode:"LOAD",rotation:"NONE",name:"lbp_ext:fast/units/fixed_walls"}
 setblock ~-16 ~1 ~18 redstone_block
-function lbp_ext:fast/next_v
-execute if score #fv lbp_info matches 0 positioned ~-18 ~43 ~18 run setblock ~ ~ ~ structure_block{mode:"LOAD",rotation:"NONE",posX:-3,posY:-19,posZ:0,name:"lbp_ext:fast/units/fixed_right_0"}
-execute if score #fv lbp_info matches 1 positioned ~-18 ~43 ~18 run setblock ~ ~ ~ structure_block{mode:"LOAD",rotation:"NONE",posX:-3,posY:-19,posZ:0,name:"lbp_ext:fast/units/fixed_right_1"}
+setblock ~-15 ~21 ~48 structure_block{mode:"LOAD",rotation:"NONE",posX:-1,posY:-21,posZ:-30,integrity:0.01f,name:"lbp_ext:fast/units/fixed_walls_ov0"}
+execute positioned ~-15 ~21 ~48 run function lbp_ext:fast/seed_sb
+setblock ~-15 ~22 ~48 redstone_block
+fill ~-15 ~21 ~48 ~-15 ~22 ~48 air
+setblock ~-18 ~43 ~18 structure_block{mode:"LOAD",rotation:"NONE",posX:-3,posY:-19,posZ:0,name:"lbp_ext:fast/units/fixed_right"}
 setblock ~-18 ~44 ~18 redstone_block
+setblock ~-21 ~37 ~21 structure_block{mode:"LOAD",rotation:"NONE",posX:3,posY:-13,posZ:-3,integrity:0.01f,name:"lbp_ext:fast/units/fixed_right_ov0"}
+execute positioned ~-21 ~37 ~21 run function lbp_ext:fast/seed_sb
+setblock ~-21 ~38 ~21 redstone_block
+fill ~-21 ~37 ~21 ~-21 ~38 ~21 air
 scoreboard players add current bastion.rng 3
 execute positioned ~-1 ~ ~18 run function bastionbuilder:internal/extensions/units/walls/wall_base/rot_90
 scoreboard players add current bastion.rng 2

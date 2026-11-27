@@ -16,10 +16,10 @@ fill ~ ~1 ~1 ~15 ~34 ~2 air
 fill ~32 ~1 ~1 ~47 ~34 ~2 air
 fill ~15 ~1 ~ ~40 ~16 ~ air
 fill ~47 ~1 ~-29 ~47 ~12 ~ air
+fill ~26 ~1 ~-29 ~46 ~14 ~-29 air
 fill ~ ~33 ~3 ~8 ~34 ~18 air
 fill ~32 ~33 ~3 ~40 ~34 ~18 air
 fill ~16 ~33 ~1 ~24 ~34 ~16 air
-fill ~27 ~1 ~-29 ~46 ~14 ~-29 air
 setblock ~2 ~1 ~18 structure_block{mode:"LOAD",rotation:"COUNTERCLOCKWISE_90",posX:-2,posY:0,posZ:0,name:"lbp_ext:fast/inpl/stables_a_0"}
 setblock ~2 ~2 ~18 redstone_block
 setblock ~38 ~1 ~18 structure_block{mode:"LOAD",rotation:"COUNTERCLOCKWISE_90",name:"lbp_ext:fast/inpl/stables_a_1"}

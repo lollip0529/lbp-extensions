@@ -1,3 +1,4 @@
+execute if score #has_state_inventory practice matches 1 if score rerun_terrain settings matches 0 if score #save_step practice matches -1..6 run function lbp_ext:fast/save/flush
 function lbp_ext:fast/cancel_pending
 schedule clear practice:_start/run_tick
 schedule clear practice:_start/wait_for_movement/_standard/wait
